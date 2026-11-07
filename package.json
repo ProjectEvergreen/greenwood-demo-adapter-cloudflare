@@ -25,8 +25,7 @@
     "serve": "greenwood serve",
     "start": "npm run serve",
     "check": "tsc",
-    "test": "node --test test/cloudflare-adapter.test.js",
-    "postinstall": "patch-package"
+    "test": "node --test test/cloudflare-adapter.test.js"
   },
   "dependencies": {
     "lit": "^3.3.3"
@@ -34,7 +33,7 @@
   "devDependencies": {
     "@greenwood/cli": "~0.35.0-alpha.4",
     "@greenwood/plugin-adapter-cloudflare": "~0.35.0-alpha.4",
-    "patch-package": "^8.0.1",
+    "@greenwood/plugin-renderer-lit": "~0.35.0-alpha.4",
     "typescript": "^6.0.3",
     "wrangler": "^4.147.0"
   }
