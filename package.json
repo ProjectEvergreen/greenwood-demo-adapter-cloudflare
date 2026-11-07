@@ -27,7 +27,8 @@
     "check": "tsc"
   },
   "devDependencies": {
-    "@greenwood/cli": "~0.35.0-alpha.2",
+    "@greenwood/cli": "~0.35.0-alpha.4",
+    "@greenwood/plugin-adapter-cloudflare": "~0.35.0-alpha.4",
     "typescript": "^6.0.3",
     "wrangler": "^4.147.0"
   }
