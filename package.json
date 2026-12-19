@@ -26,14 +26,14 @@
     "start": "npm run serve",
     "check": "tsc"
   },
+  "dependencies": {
+    "lit": "^3.3.3"
+  },
   "devDependencies": {
     "@greenwood/cli": "~0.35.0",
     "@greenwood/plugin-adapter-cloudflare": "~0.35.0",
+    "@greenwood/plugin-renderer-lit": "~0.35.0",
     "typescript": "^6.0.3",
-    "wrangler": "^4.147.0",
-    "@greenwood/plugin-renderer-lit": "~0.35.0"
-  },
-  "dependencies": {
-    "lit": "^3.3.3"
+    "wrangler": "^4.147.0"
   }
 }

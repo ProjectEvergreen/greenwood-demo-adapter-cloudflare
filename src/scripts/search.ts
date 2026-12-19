@@ -14,7 +14,7 @@ window.addEventListener('DOMContentLoaded', () => {
         'content-type': 'application/x-www-form-urlencoded'
       }
     }).then(response => response.text());
-    
+
     // Parse the declarative shadow roots and Lit's hydration markers together.
     searchOutput?.setHTMLUnsafe(html);
   });
